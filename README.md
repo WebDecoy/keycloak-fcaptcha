@@ -30,7 +30,7 @@ Add the FCaptcha instance origin to the realm's Content Security Policy `script-
 ## Docker
 
 ```dockerfile
-FROM quay.io/keycloak/keycloak:26.3.3
+FROM quay.io/keycloak/keycloak:26.8.4
 COPY target/keycloak-fcaptcha-0.1.0.jar /opt/keycloak/providers/
 RUN /opt/keycloak/bin/kc.sh build
 ```
